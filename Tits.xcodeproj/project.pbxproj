@@ -1,0 +1,118 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B001 /* TitsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001; };
+		B002 /* FeedSide.swift in Sources */ = {isa = PBXBuildFile; fileRef = F002; };
+		B003 /* FeedSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F003; };
+		B004 /* MedicationEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F004; };
+		B005 /* DurationFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F005; };
+		B006 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F006; };
+		B007 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F007; };
+		B008 /* MedicationFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F008; };
+		B009 /* TimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F009; };
+		B010 /* DurationFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F010; };
+		B011 /* Tits.app in Frameworks */ = {isa = PBXBuildFile; fileRef = P001; };
+		B012 /* BloodPressureReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = F011; };
+		B013 /* FeedSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = F012; };
+		B014 /* BloodPressureFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F013; };
+		B015 /* FeedSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F014; };
+		B016 /* FeedSummaryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F015; };
+		B017 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F016; };
+		B018 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F017; };
+		B019 /* ManualFeedFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F018; };
+		B020 /* NappyType.swift in Sources */ = {isa = PBXBuildFile; fileRef = F019; };
+		B021 /* NappyEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F020; };
+		B022 /* NappyFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F021; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		X001 = {isa = PBXContainerItemProxy; containerPortal = PROJ; proxyType = 1; remoteGlobalIDString = TARGET_APP; remoteInfo = Tits; };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitsApp.swift; sourceTree = "<group>"; };
+		F002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedSide.swift; sourceTree = "<group>"; };
+		F003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedSession.swift; sourceTree = "<group>"; };
+		F004 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicationEvent.swift; sourceTree = "<group>"; };
+		F005 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DurationFormatter.swift; sourceTree = "<group>"; };
+		F006 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		F007 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		F008 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicationFormView.swift; sourceTree = "<group>"; };
+		F009 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineView.swift; sourceTree = "<group>"; };
+		F010 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DurationFormatterTests.swift; sourceTree = "<group>"; };
+		F011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BloodPressureReading.swift; sourceTree = "<group>"; };
+		F012 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedSummary.swift; sourceTree = "<group>"; };
+		F013 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BloodPressureFormView.swift; sourceTree = "<group>"; };
+		F014 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedSummaryView.swift; sourceTree = "<group>"; };
+		F015 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedSummaryTests.swift; sourceTree = "<group>"; };
+		F016 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		F017 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F018 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualFeedFormView.swift; sourceTree = "<group>"; };
+		F019 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NappyType.swift; sourceTree = "<group>"; };
+		F020 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NappyEvent.swift; sourceTree = "<group>"; };
+		F021 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NappyFormView.swift; sourceTree = "<group>"; };
+		P001 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tits.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		P002 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TitsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		PH_APP_FRAMEWORKS = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		PH_TEST_FRAMEWORKS = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (B011,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		MAIN = {isa = PBXGroup; children = (G_APP, G_TESTS, PRODUCTS); sourceTree = "<group>"; };
+		G_APP = {isa = PBXGroup; children = (G_APP_ENTRY, G_MODELS, G_UTILITIES, G_VIEWS, F017); path = Tits; sourceTree = "<group>"; };
+		G_APP_ENTRY = {isa = PBXGroup; children = (F001,); path = App; sourceTree = "<group>"; };
+		G_MODELS = {isa = PBXGroup; children = (F002, F003, F004, F011, F019, F020); path = Models; sourceTree = "<group>"; };
+		G_UTILITIES = {isa = PBXGroup; children = (F005, F012, F016); path = Utilities; sourceTree = "<group>"; };
+		G_VIEWS = {isa = PBXGroup; children = (F006, F007, F008, F009, F013, F014, F018, F021); path = Views; sourceTree = "<group>"; };
+		G_TESTS = {isa = PBXGroup; children = (F010, F015); path = TitsTests; sourceTree = "<group>"; };
+		PRODUCTS = {isa = PBXGroup; children = (P001, P002); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TARGET_APP = {isa = PBXNativeTarget; buildConfigurationList = CONFIG_APP; buildPhases = (PH_APP_SOURCES, PH_APP_FRAMEWORKS, PH_APP_RESOURCES); buildRules = (); dependencies = (); name = Tits; productName = Tits; productReference = P001; productType = "com.apple.product-type.application"; };
+		TARGET_TEST = {isa = PBXNativeTarget; buildConfigurationList = CONFIG_TEST; buildPhases = (PH_TEST_SOURCES, PH_TEST_FRAMEWORKS, PH_TEST_RESOURCES); buildRules = (); dependencies = (DEP_TEST_APP,); name = TitsTests; productName = TitsTests; productReference = P002; productType = "com.apple.product-type.bundle.unit-test"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PROJ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 2600; LastUpgradeCheck = 2600; TargetAttributes = {TARGET_APP = {CreatedOnToolsVersion = 26.0; }; TARGET_TEST = {CreatedOnToolsVersion = 26.0; TestTargetID = TARGET_APP; };};}; buildConfigurationList = CONFIG_PROJECT; compatibilityVersion = "Xcode 15.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = MAIN; productRefGroup = PRODUCTS; projectDirPath = ""; projectRoot = ""; targets = (TARGET_APP, TARGET_TEST); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		PH_APP_RESOURCES = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (B018,); runOnlyForDeploymentPostprocessing = 0; };
+		PH_TEST_RESOURCES = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		PH_APP_SOURCES = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B001, B002, B003, B004, B005, B006, B007, B008, B009, B012, B013, B014, B015, B017, B019, B020, B021, B022); runOnlyForDeploymentPostprocessing = 0; };
+		PH_TEST_SOURCES = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B010, B016); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DEP_TEST_APP = {isa = PBXTargetDependency; target = TARGET_APP; targetProxy = X001; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		PROJ_DEBUG = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; ENABLE_TESTABILITY = YES; GCC_C_LANGUAGE_STANDARD = gnu17; SWIFT_VERSION = 6.0;}; name = Debug; };
+		PROJ_RELEASE = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; GCC_C_LANGUAGE_STANDARD = gnu17; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_VERSION = 6.0;}; name = Release; };
+		APP_DEBUG = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_ASSET_PATHS = ""; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Udder Chaos"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = com.garethevans.udderchaos; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SUPPORTS_MACCATALYST = NO; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = 1;}; name = Debug; };
+		APP_RELEASE = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Udder Chaos"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = com.garethevans.udderchaos; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SUPPORTS_MACCATALYST = NO; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = 1;}; name = Release; };
+		TEST_DEBUG = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; PRODUCT_BUNDLE_IDENTIFIER = com.garethevans.udderchaos.tests; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tits.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Tits";}; name = Debug; };
+		TEST_RELEASE = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; PRODUCT_BUNDLE_IDENTIFIER = com.garethevans.udderchaos.tests; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tits.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Tits";}; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CONFIG_PROJECT = {isa = XCConfigurationList; buildConfigurations = (PROJ_DEBUG, PROJ_RELEASE); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		CONFIG_APP = {isa = XCConfigurationList; buildConfigurations = (APP_DEBUG, APP_RELEASE); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		CONFIG_TEST = {isa = XCConfigurationList; buildConfigurations = (TEST_DEBUG, TEST_RELEASE); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = PROJ;
+}
