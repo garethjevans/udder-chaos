@@ -8,7 +8,13 @@ struct TitsApp: App {
             RootView()
         }
         .modelContainer(
-            for: [FeedSession.self, MedicationEvent.self, BloodPressureReading.self, NappyEvent.self]
+            for: [
+                FeedSession.self,
+                MedicationEvent.self,
+                BloodPressureReading.self,
+                NappyEvent.self,
+                BabyWeightReading.self
+            ]
         )
     }
 }

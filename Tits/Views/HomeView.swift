@@ -7,12 +7,14 @@ struct HomeView: View {
     @Query(sort: \MedicationEvent.takenAt, order: .reverse) private var medications: [MedicationEvent]
     @Query(sort: \BloodPressureReading.recordedAt, order: .reverse) private var bloodPressureReadings: [BloodPressureReading]
     @Query(sort: \NappyEvent.changedAt, order: .reverse) private var nappies: [NappyEvent]
+    @Query(sort: \BabyWeightReading.recordedAt, order: .reverse) private var weights: [BabyWeightReading]
 
     @State private var selectedSide: FeedSide = .left
     @State private var showingMedicationSheet = false
     @State private var showingBloodPressureSheet = false
     @State private var showingManualFeedSheet = false
     @State private var showingNappySheet = false
+    @State private var showingWeightSheet = false
 
     private var activeFeed: FeedSession? { feeds.first(where: \.isActive) }
 
@@ -41,6 +43,9 @@ struct HomeView: View {
             }
             .sheet(isPresented: $showingNappySheet) {
                 NappyFormView()
+            }
+            .sheet(isPresented: $showingWeightSheet) {
+                BabyWeightFormView()
             }
         }
     }
@@ -114,6 +119,16 @@ struct HomeView: View {
             .buttonStyle(.bordered)
             .tint(AppTheme.bloodPressure)
             .controlSize(.large)
+
+            Button {
+                showingWeightSheet = true
+            } label: {
+                Label("Record Baby Weight", systemImage: "scalemass.fill")
+                    .frame(maxWidth: .infinity)
+            }
+            .buttonStyle(.bordered)
+            .tint(AppTheme.weight)
+            .controlSize(.large)
         }
     }
 
@@ -167,6 +182,14 @@ struct HomeView: View {
                     .foregroundStyle(AppTheme.nappy)
             } else {
                 Text("No nappies logged yet")
+                    .foregroundStyle(.secondary)
+            }
+
+            if let weight = weights.first {
+                Label("Latest weight: \(weight.displayValue)", systemImage: "scalemass")
+                    .foregroundStyle(AppTheme.weight)
+            } else {
+                Text("No baby weight recorded yet")
                     .foregroundStyle(.secondary)
             }
         }

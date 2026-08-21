@@ -27,6 +27,7 @@ The first version has no third-party dependencies, backend, OpenAI API key, or p
 - Add manual feed records with a custom start and finish time
 - Log medication name, dose, time, and notes
 - Record blood pressure, optional pulse, time, and notes
+- Record baby weight in kilograms or pounds and ounces, with weight trends over time
 - Log wet, dirty, or mixed nappies with a timestamp and comments
 - View a combined chronological timeline
 - Remove entries from the timeline with a labelled swipe action

@@ -31,6 +31,11 @@
 		B023 /* BloodPressureTrend.swift in Sources */ = {isa = PBXBuildFile; fileRef = F022; };
 		B024 /* BloodPressureTrendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F023; };
 		B025 /* BloodPressureTrendTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F024; };
+		B026 /* WeightUnit.swift in Sources */ = {isa = PBXBuildFile; fileRef = F025; };
+		B027 /* BabyWeightReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = F026; };
+		B028 /* BabyWeightConversion.swift in Sources */ = {isa = PBXBuildFile; fileRef = F027; };
+		B029 /* BabyWeightFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F028; };
+		B030 /* BabyWeightConversionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F029; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -62,6 +67,11 @@
 		F022 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BloodPressureTrend.swift; sourceTree = "<group>"; };
 		F023 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BloodPressureTrendsView.swift; sourceTree = "<group>"; };
 		F024 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BloodPressureTrendTests.swift; sourceTree = "<group>"; };
+		F025 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightUnit.swift; sourceTree = "<group>"; };
+		F026 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyWeightReading.swift; sourceTree = "<group>"; };
+		F027 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyWeightConversion.swift; sourceTree = "<group>"; };
+		F028 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyWeightFormView.swift; sourceTree = "<group>"; };
+		F029 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyWeightConversionTests.swift; sourceTree = "<group>"; };
 		P001 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tits.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		P002 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TitsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -75,10 +85,10 @@
 		MAIN = {isa = PBXGroup; children = (G_APP, G_TESTS, PRODUCTS); sourceTree = "<group>"; };
 		G_APP = {isa = PBXGroup; children = (G_APP_ENTRY, G_MODELS, G_UTILITIES, G_VIEWS, F017); path = Tits; sourceTree = "<group>"; };
 		G_APP_ENTRY = {isa = PBXGroup; children = (F001,); path = App; sourceTree = "<group>"; };
-		G_MODELS = {isa = PBXGroup; children = (F002, F003, F004, F011, F019, F020); path = Models; sourceTree = "<group>"; };
-		G_UTILITIES = {isa = PBXGroup; children = (F005, F012, F016, F022); path = Utilities; sourceTree = "<group>"; };
-		G_VIEWS = {isa = PBXGroup; children = (F006, F007, F008, F009, F013, F014, F018, F021, F023); path = Views; sourceTree = "<group>"; };
-		G_TESTS = {isa = PBXGroup; children = (F010, F015, F024); path = TitsTests; sourceTree = "<group>"; };
+		G_MODELS = {isa = PBXGroup; children = (F002, F003, F004, F011, F019, F020, F025, F026); path = Models; sourceTree = "<group>"; };
+		G_UTILITIES = {isa = PBXGroup; children = (F005, F012, F016, F022, F027); path = Utilities; sourceTree = "<group>"; };
+		G_VIEWS = {isa = PBXGroup; children = (F006, F007, F008, F009, F013, F014, F018, F021, F023, F028); path = Views; sourceTree = "<group>"; };
+		G_TESTS = {isa = PBXGroup; children = (F010, F015, F024, F029); path = TitsTests; sourceTree = "<group>"; };
 		PRODUCTS = {isa = PBXGroup; children = (P001, P002); name = Products; sourceTree = "<group>"; };
 /* End PBXGroup section */
 
@@ -97,8 +107,8 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		PH_APP_SOURCES = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B001, B002, B003, B004, B005, B006, B007, B008, B009, B012, B013, B014, B015, B017, B019, B020, B021, B022, B023, B024); runOnlyForDeploymentPostprocessing = 0; };
-		PH_TEST_SOURCES = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B010, B016, B025); runOnlyForDeploymentPostprocessing = 0; };
+		PH_APP_SOURCES = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B001, B002, B003, B004, B005, B006, B007, B008, B009, B012, B013, B014, B015, B017, B019, B020, B021, B022, B023, B024, B026, B027, B028, B029); runOnlyForDeploymentPostprocessing = 0; };
+		PH_TEST_SOURCES = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B010, B016, B025, B030); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */

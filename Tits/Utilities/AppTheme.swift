@@ -14,6 +14,7 @@ enum AppTheme {
     static let medication = adaptive(light: 0x64866E, dark: 0x8FBA9A)
     static let bloodPressure = adaptive(light: 0xB7534F, dark: 0xED8580)
     static let nappy = adaptive(light: 0xB77932, dark: 0xE2B568)
+    static let weight = adaptive(light: 0x3E7882, dark: 0x78B8C1)
 
     private static func adaptive(light: UInt, dark: UInt) -> Color {
         Color(uiColor: UIColor { traits in

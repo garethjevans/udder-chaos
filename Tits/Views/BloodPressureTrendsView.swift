@@ -4,7 +4,9 @@ import SwiftUI
 
 struct BloodPressureTrendsView: View {
     @Query(sort: \BloodPressureReading.recordedAt) private var readings: [BloodPressureReading]
+    @Query(sort: \BabyWeightReading.recordedAt) private var weightReadings: [BabyWeightReading]
     @State private var selectedRange = BloodPressureRange.thirtyDays
+    @State private var weightUnit = WeightUnit.kilograms
 
     private var visibleReadings: [BloodPressureReading] {
         BloodPressureTrend.readings(from: readings, range: selectedRange)
@@ -12,6 +14,11 @@ struct BloodPressureTrendsView: View {
 
     private var pulseReadings: [BloodPressureReading] {
         visibleReadings.filter { $0.pulse != nil }
+    }
+
+    private var visibleWeights: [BabyWeightReading] {
+        guard let start = selectedRange.startDate(relativeTo: .now) else { return weightReadings }
+        return weightReadings.filter { $0.recordedAt >= start && $0.recordedAt <= .now }
     }
 
     var body: some View {
@@ -25,14 +32,15 @@ struct BloodPressureTrendsView: View {
                     }
                     .pickerStyle(.segmented)
 
-                    if visibleReadings.isEmpty {
+                    if visibleReadings.isEmpty && visibleWeights.isEmpty {
                         ContentUnavailableView(
-                            "No blood pressure readings",
-                            systemImage: "heart.text.square",
-                            description: Text("Record a reading from the Home tab to see trends here.")
+                            "No health readings",
+                            systemImage: "chart.xyaxis.line",
+                            description: Text("Record blood pressure or baby weight from the Home tab to see trends here.")
                         )
                         .frame(minHeight: 360)
                     } else {
+                        if !visibleReadings.isEmpty {
                         chartCard(title: "Blood pressure", unit: "mmHg") {
                             Chart(visibleReadings) { reading in
                                 LineMark(
@@ -74,7 +82,32 @@ struct BloodPressureTrendsView: View {
                             }
                         }
 
-                        Text("Showing \(visibleReadings.count) reading\(visibleReadings.count == 1 ? "" : "s")")
+                        }
+
+                        if !visibleWeights.isEmpty {
+                            VStack(spacing: 12) {
+                                Picker("Weight unit", selection: $weightUnit) {
+                                    ForEach(WeightUnit.allCases) { unit in
+                                        Text(unit.title).tag(unit)
+                                    }
+                                }
+                                .pickerStyle(.segmented)
+
+                                chartCard(title: "Baby weight", unit: weightUnit == .kilograms ? "kg" : "lb") {
+                                    Chart(visibleWeights) { reading in
+                                        LineMark(
+                                            x: .value("Date", reading.recordedAt),
+                                            y: .value("Weight", chartWeight(reading))
+                                        )
+                                        .foregroundStyle(AppTheme.weight)
+                                        .symbol(.circle)
+                                    }
+                                    .chartYScale(domain: weightDomain)
+                                }
+                            }
+                        }
+
+                        Text("Showing \(visibleReadings.count) BP and \(visibleWeights.count) weight readings")
                             .font(.footnote)
                             .foregroundStyle(.secondary)
                     }
@@ -82,7 +115,7 @@ struct BloodPressureTrendsView: View {
                 .padding()
             }
             .background(AppTheme.background)
-            .navigationTitle("BP Trends")
+            .navigationTitle("Trends")
         }
     }
 
@@ -93,6 +126,14 @@ struct BloodPressureTrendsView: View {
 
     private var pulseDomain: ClosedRange<Double> {
         paddedDomain(for: pulseReadings.compactMap { $0.pulse.map(Double.init) }, minimumPadding: 5)
+    }
+
+    private var weightDomain: ClosedRange<Double> {
+        paddedDomain(for: visibleWeights.map(chartWeight), minimumPadding: weightUnit == .kilograms ? 0.1 : 0.25)
+    }
+
+    private func chartWeight(_ reading: BabyWeightReading) -> Double {
+        weightUnit == .kilograms ? reading.kilograms : reading.pounds
     }
 
     private func paddedDomain(for values: [Double], minimumPadding: Double) -> ClosedRange<Double> {
