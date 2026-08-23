@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import Tits
+@testable import UdderChaos
 
 struct FeedSummaryTests {
     @Test func groupsCompletedFeedsByDayAndSide() throws {

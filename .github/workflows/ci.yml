@@ -42,8 +42,8 @@ jobs:
           xcrun simctl boot "$DEVICE_ID" || true
           xcrun simctl bootstatus "$DEVICE_ID" -b
           xcodebuild \
-            -project Tits.xcodeproj \
-            -scheme Tits \
+            -project UdderChaos.xcodeproj \
+            -scheme UdderChaos \
             -configuration Debug \
             -destination "id=$DEVICE_ID" \
             -derivedDataPath "$RUNNER_TEMP/DerivedData" \
@@ -65,8 +65,8 @@ jobs:
       - name: Build Release for iOS Simulator
         run: |
           xcodebuild \
-            -project Tits.xcodeproj \
-            -scheme Tits \
+            -project UdderChaos.xcodeproj \
+            -scheme UdderChaos \
             -configuration Release \
             -destination "generic/platform=iOS Simulator" \
             -derivedDataPath "$RUNNER_TEMP/DerivedData" \

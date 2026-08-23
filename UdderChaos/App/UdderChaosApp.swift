@@ -2,7 +2,7 @@ import SwiftData
 import SwiftUI
 
 @main
-struct TitsApp: App {
+struct UdderChaosApp: App {
     var body: some Scene {
         WindowGroup {
             RootView()

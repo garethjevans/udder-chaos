@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		B001 /* TitsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001 /* TitsApp.swift */; };
+		B001 /* UdderChaosApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F001 /* UdderChaosApp.swift */; };
 		B002 /* FeedSide.swift in Sources */ = {isa = PBXBuildFile; fileRef = F002 /* FeedSide.swift */; };
 		B003 /* FeedSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F003 /* FeedSession.swift */; };
 		B004 /* MedicationEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F004 /* MedicationEvent.swift */; };
@@ -17,7 +17,7 @@
 		B008 /* MedicationFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F008 /* MedicationFormView.swift */; };
 		B009 /* TimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F009 /* TimelineView.swift */; };
 		B010 /* DurationFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F010 /* DurationFormatterTests.swift */; };
-		B011 /* Tits.app in Frameworks */ = {isa = PBXBuildFile; fileRef = P001 /* Tits.app */; };
+		B011 /* UdderChaos.app in Frameworks */ = {isa = PBXBuildFile; fileRef = P001 /* UdderChaos.app */; };
 		B012 /* BloodPressureReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = F011 /* BloodPressureReading.swift */; };
 		B013 /* FeedSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = F012 /* FeedSummary.swift */; };
 		B014 /* BloodPressureFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F013 /* BloodPressureFormView.swift */; };
@@ -45,12 +45,12 @@
 			containerPortal = PROJ /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = TARGET_APP;
-			remoteInfo = Tits;
+			remoteInfo = UdderChaos;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		F001 /* TitsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitsApp.swift; sourceTree = "<group>"; };
+		F001 /* UdderChaosApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UdderChaosApp.swift; sourceTree = "<group>"; };
 		F002 /* FeedSide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedSide.swift; sourceTree = "<group>"; };
 		F003 /* FeedSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedSession.swift; sourceTree = "<group>"; };
 		F004 /* MedicationEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicationEvent.swift; sourceTree = "<group>"; };
@@ -79,8 +79,8 @@
 		F027 /* BabyWeightConversion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyWeightConversion.swift; sourceTree = "<group>"; };
 		F028 /* BabyWeightFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyWeightFormView.swift; sourceTree = "<group>"; };
 		F029 /* BabyWeightConversionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyWeightConversionTests.swift; sourceTree = "<group>"; };
-		P001 /* Tits.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tits.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		P002 /* TitsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TitsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		P001 /* UdderChaos.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = UdderChaos.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		P002 /* UdderChaosTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = UdderChaosTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -95,14 +95,14 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B011 /* Tits.app in Frameworks */,
+				B011 /* UdderChaos.app in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		G_APP /* Tits */ = {
+		G_APP /* UdderChaos */ = {
 			isa = PBXGroup;
 			children = (
 				G_APP_ENTRY /* App */,
@@ -111,13 +111,13 @@
 				G_VIEWS /* Views */,
 				F017 /* Assets.xcassets */,
 			);
-			path = Tits;
+			path = UdderChaos;
 			sourceTree = "<group>";
 		};
 		G_APP_ENTRY /* App */ = {
 			isa = PBXGroup;
 			children = (
-				F001 /* TitsApp.swift */,
+				F001 /* UdderChaosApp.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -137,7 +137,7 @@
 			path = Models;
 			sourceTree = "<group>";
 		};
-		G_TESTS /* TitsTests */ = {
+		G_TESTS /* UdderChaosTests */ = {
 			isa = PBXGroup;
 			children = (
 				F010 /* DurationFormatterTests.swift */,
@@ -145,7 +145,7 @@
 				F024 /* BloodPressureTrendTests.swift */,
 				F029 /* BabyWeightConversionTests.swift */,
 			);
-			path = TitsTests;
+			path = UdderChaosTests;
 			sourceTree = "<group>";
 		};
 		G_UTILITIES /* Utilities */ = {
@@ -180,8 +180,8 @@
 		MAIN = {
 			isa = PBXGroup;
 			children = (
-				G_APP /* Tits */,
-				G_TESTS /* TitsTests */,
+				G_APP /* UdderChaos */,
+				G_TESTS /* UdderChaosTests */,
 				PRODUCTS /* Products */,
 			);
 			sourceTree = "<group>";
@@ -189,8 +189,8 @@
 		PRODUCTS /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				P001 /* Tits.app */,
-				P002 /* TitsTests.xctest */,
+				P001 /* UdderChaos.app */,
+				P002 /* UdderChaosTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -198,9 +198,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		TARGET_APP /* Tits */ = {
+		TARGET_APP /* UdderChaos */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = CONFIG_APP /* Build configuration list for PBXNativeTarget "Tits" */;
+			buildConfigurationList = CONFIG_APP /* Build configuration list for PBXNativeTarget "UdderChaos" */;
 			buildPhases = (
 				PH_APP_SOURCES /* Sources */,
 				PH_APP_FRAMEWORKS /* Frameworks */,
@@ -210,14 +210,14 @@
 			);
 			dependencies = (
 			);
-			name = Tits;
-			productName = Tits;
-			productReference = P001 /* Tits.app */;
+			name = UdderChaos;
+			productName = UdderChaos;
+			productReference = P001 /* UdderChaos.app */;
 			productType = "com.apple.product-type.application";
 		};
-		TARGET_TEST /* TitsTests */ = {
+		TARGET_TEST /* UdderChaosTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = CONFIG_TEST /* Build configuration list for PBXNativeTarget "TitsTests" */;
+			buildConfigurationList = CONFIG_TEST /* Build configuration list for PBXNativeTarget "UdderChaosTests" */;
 			buildPhases = (
 				PH_TEST_SOURCES /* Sources */,
 				PH_TEST_FRAMEWORKS /* Frameworks */,
@@ -228,9 +228,9 @@
 			dependencies = (
 				DEP_TEST_APP /* PBXTargetDependency */,
 			);
-			name = TitsTests;
-			productName = TitsTests;
-			productReference = P002 /* TitsTests.xctest */;
+			name = UdderChaosTests;
+			productName = UdderChaosTests;
+			productReference = P002 /* UdderChaosTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
@@ -252,7 +252,7 @@
 					};
 				};
 			};
-			buildConfigurationList = CONFIG_PROJECT /* Build configuration list for PBXProject "Tits" */;
+			buildConfigurationList = CONFIG_PROJECT /* Build configuration list for PBXProject "UdderChaos" */;
 			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -265,8 +265,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				TARGET_APP /* Tits */,
-				TARGET_TEST /* TitsTests */,
+				TARGET_APP /* UdderChaos */,
+				TARGET_TEST /* UdderChaosTests */,
 			);
 		};
 /* End PBXProject section */
@@ -294,7 +294,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B001 /* TitsApp.swift in Sources */,
+				B001 /* UdderChaosApp.swift in Sources */,
 				B002 /* FeedSide.swift in Sources */,
 				B003 /* FeedSession.swift in Sources */,
 				B004 /* MedicationEvent.swift in Sources */,
@@ -337,7 +337,7 @@
 /* Begin PBXTargetDependency section */
 		DEP_TEST_APP /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = TARGET_APP /* Tits */;
+			target = TARGET_APP /* UdderChaos */;
 			targetProxy = X001 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -491,7 +491,7 @@
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = 1;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tits.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Tits";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/UdderChaos.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/UdderChaos";
 			};
 			name = Debug;
 		};
@@ -508,14 +508,14 @@
 				SDKROOT = iphoneos;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = 1;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tits.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Tits";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/UdderChaos.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/UdderChaos";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		CONFIG_APP /* Build configuration list for PBXNativeTarget "Tits" */ = {
+		CONFIG_APP /* Build configuration list for PBXNativeTarget "UdderChaos" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				APP_DEBUG /* Debug */,
@@ -524,7 +524,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		CONFIG_PROJECT /* Build configuration list for PBXProject "Tits" */ = {
+		CONFIG_PROJECT /* Build configuration list for PBXProject "UdderChaos" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				PROJ_DEBUG /* Debug */,
@@ -533,7 +533,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		CONFIG_TEST /* Build configuration list for PBXNativeTarget "TitsTests" */ = {
+		CONFIG_TEST /* Build configuration list for PBXNativeTarget "UdderChaosTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				TEST_DEBUG /* Debug */,
