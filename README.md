@@ -1,4 +1,4 @@
-# Tits
+# Udder Chaos
 
 A private, local-first iPhone app for tracking breastfeeding sessions and medication events.
 
@@ -14,7 +14,7 @@ A private, local-first iPhone app for tracking breastfeeding sessions and medica
 2. Launch Xcode once and allow it to install additional components.
 3. If needed, select it from Terminal:
    `sudo xcode-select --switch /Applications/Xcode.app/Contents/Developer`
-4. Open `Tits.xcodeproj`.
+4. Open `UdderChaos.xcodeproj`.
 5. Select an iPhone Simulator and press Run.
 
 The application bundle identifier is `com.garethevans.udderchaos`.
@@ -23,7 +23,7 @@ The first version has no third-party dependencies, backend, OpenAI API key, or p
 
 ## Scope
 
-- Start and stop left/right breastfeeding sessions
+- Start, pause, resume, and stop left/right breastfeeding sessions
 - Add manual feed records with a custom start and finish time
 - Log medication name, dose, time, and notes
 - Record blood pressure, optional pulse, time, and notes

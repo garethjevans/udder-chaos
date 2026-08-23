@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "TARGET_APP"
-               BuildableName = "Tits.app"
-               BlueprintName = "Tits"
-               ReferencedContainer = "container:Tits.xcodeproj">
+               BuildableName = "UdderChaos.app"
+               BlueprintName = "UdderChaos"
+               ReferencedContainer = "container:UdderChaos.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -29,9 +29,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "TARGET_TEST"
-               BuildableName = "TitsTests.xctest"
-               BlueprintName = "TitsTests"
-               ReferencedContainer = "container:Tits.xcodeproj">
+               BuildableName = "UdderChaosTests.xctest"
+               BlueprintName = "UdderChaosTests"
+               ReferencedContainer = "container:UdderChaos.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -47,9 +47,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "TARGET_TEST"
-               BuildableName = "TitsTests.xctest"
-               BlueprintName = "TitsTests"
-               ReferencedContainer = "container:Tits.xcodeproj">
+               BuildableName = "UdderChaosTests.xctest"
+               BlueprintName = "UdderChaosTests"
+               ReferencedContainer = "container:UdderChaos.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -69,9 +69,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "TARGET_APP"
-            BuildableName = "Tits.app"
-            BlueprintName = "Tits"
-            ReferencedContainer = "container:Tits.xcodeproj">
+            BuildableName = "UdderChaos.app"
+            BlueprintName = "UdderChaos"
+            ReferencedContainer = "container:UdderChaos.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -86,9 +86,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "TARGET_APP"
-            BuildableName = "Tits.app"
-            BlueprintName = "Tits"
-            ReferencedContainer = "container:Tits.xcodeproj">
+            BuildableName = "UdderChaos.app"
+            BlueprintName = "UdderChaos"
+            ReferencedContainer = "container:UdderChaos.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

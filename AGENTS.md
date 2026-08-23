@@ -1,6 +1,6 @@
-# Tits engineering guide
+# Udder Chaos engineering guide
 
-Tits is a private iPhone newborn-tracking app written in Swift and SwiftUI.
+Udder Chaos is a private iPhone newborn-tracking app written in Swift and SwiftUI.
 
 ## Architecture
 
@@ -12,4 +12,4 @@ Tits is a private iPhone newborn-tracking app written in Swift and SwiftUI.
 
 ## Verification
 
-Build and test with the `Tits` scheme on an iPhone simulator.
+Build and test with the `UdderChaos` scheme on an iPhone simulator.

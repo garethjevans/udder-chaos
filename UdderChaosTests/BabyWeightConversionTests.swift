@@ -1,5 +1,5 @@
 import Testing
-@testable import Tits
+@testable import UdderChaos
 
 struct BabyWeightConversionTests {
     @Test func convertsKilogramsToGrams() {
