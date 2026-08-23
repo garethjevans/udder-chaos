@@ -34,10 +34,9 @@ final class BabyWeightReading {
     var displayValue: String {
         switch preferredUnit {
         case .kilograms:
-            return String(format: "%.3g kg", kilograms)
+            return BabyWeightConversion.kilogramsString(fromGrams: grams)
         case .poundsAndOunces:
-            let totalOunces = Int((grams / 28.349523125).rounded())
-            return "\(totalOunces / 16) lb \(totalOunces % 16) oz"
+            return BabyWeightConversion.poundsAndOuncesString(fromGrams: grams)
         }
     }
 }

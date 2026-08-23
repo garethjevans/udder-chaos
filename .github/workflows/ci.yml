@@ -40,7 +40,7 @@ jobs:
       - name: Run tests
         run: |
           xcrun simctl boot "$DEVICE_ID" || true
-          xcrun simctl bootstatus "$DEVICE_ID" --block
+          xcrun simctl bootstatus "$DEVICE_ID" -b
           xcodebuild \
             -project Tits.xcodeproj \
             -scheme Tits \

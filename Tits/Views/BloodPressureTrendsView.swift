@@ -103,6 +103,17 @@ struct BloodPressureTrendsView: View {
                                         .symbol(.circle)
                                     }
                                     .chartYScale(domain: weightDomain)
+                                    .chartYAxis {
+                                        AxisMarks(values: .automatic(desiredCount: 5)) { value in
+                                            AxisGridLine()
+                                            AxisTick()
+                                            AxisValueLabel {
+                                                if let weight = value.as(Double.self) {
+                                                    Text(weightAxisLabel(weight))
+                                                }
+                                            }
+                                        }
+                                    }
                                 }
                             }
                         }
@@ -134,6 +145,13 @@ struct BloodPressureTrendsView: View {
 
     private func chartWeight(_ reading: BabyWeightReading) -> Double {
         weightUnit == .kilograms ? reading.kilograms : reading.pounds
+    }
+
+    private func weightAxisLabel(_ weight: Double) -> String {
+        if weightUnit == .kilograms {
+            return String(format: "%.2f kg", weight)
+        }
+        return BabyWeightConversion.poundsAndOuncesString(fromPounds: weight)
     }
 
     private func paddedDomain(for values: [Double], minimumPadding: Double) -> ClosedRange<Double> {

@@ -24,4 +24,29 @@ struct FeedSummaryTests {
         #expect(summaries[0].rightCount == 1)
         #expect(summaries[0].totalDuration == 1_000)
     }
+
+    @Test func pausedTimeIsExcludedFromFeedDuration() {
+        let start = Date(timeIntervalSince1970: 1_000)
+        let feed = FeedSession(side: .left, startedAt: start)
+
+        feed.pause(at: start.addingTimeInterval(300))
+        #expect(feed.duration(at: start.addingTimeInterval(600)) == 300)
+
+        feed.resume(at: start.addingTimeInterval(600))
+        #expect(feed.duration(at: start.addingTimeInterval(900)) == 600)
+
+        feed.stop(at: start.addingTimeInterval(1_200))
+        #expect(feed.duration == 900)
+    }
+
+    @Test func stoppingWhilePausedDoesNotCountThePausedInterval() {
+        let start = Date(timeIntervalSince1970: 1_000)
+        let feed = FeedSession(side: .right, startedAt: start)
+        feed.pause(at: start.addingTimeInterval(120))
+        feed.stop(at: start.addingTimeInterval(420))
+
+        #expect(feed.duration == 120)
+        #expect(!feed.isActive)
+        #expect(!feed.isPaused)
+    }
 }
