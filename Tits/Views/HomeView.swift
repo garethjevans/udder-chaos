@@ -23,9 +23,7 @@ struct HomeView: View {
             ScrollView {
                 VStack(spacing: 24) {
                     feedCard
-                    manualFeedButton
-                    nappyButton
-                    healthButtons
+                    actionButtons
                     recentSummary
                 }
                 .padding()
@@ -53,16 +51,34 @@ struct HomeView: View {
     private var feedCard: some View {
         VStack(spacing: 16) {
             if let activeFeed {
-                Text("Feeding on the \(activeFeed.side.title.lowercased())")
+                Text(activeFeed.isPaused ? "Feed paused" : "Feeding on the \(activeFeed.side.title.lowercased())")
                     .font(.headline)
-                Text(activeFeed.startedAt, style: .timer)
-                    .font(.system(size: 42, weight: .semibold, design: .rounded))
-                    .monospacedDigit()
-                Button("Stop Feed", role: .destructive) {
-                    activeFeed.endedAt = .now
+                SwiftUI.TimelineView(.periodic(from: .now, by: 1)) { context in
+                    Text(DurationFormatter.timerString(from: activeFeed.duration(at: context.date)))
+                        .font(.system(size: 42, weight: .semibold, design: .rounded))
+                        .monospacedDigit()
                 }
-                .buttonStyle(.borderedProminent)
-                .tint(AppTheme.bloodPressure)
+
+                HStack(spacing: 12) {
+                    Button {
+                        activeFeed.isPaused ? activeFeed.resume() : activeFeed.pause()
+                    } label: {
+                        Label(
+                            activeFeed.isPaused ? "Resume" : "Pause",
+                            systemImage: activeFeed.isPaused ? "play.fill" : "pause.fill"
+                        )
+                        .frame(maxWidth: .infinity)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .tint(AppTheme.accent)
+
+                    Button("Stop", role: .destructive) {
+                        activeFeed.stop()
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .tint(AppTheme.bloodPressure)
+                    .frame(maxWidth: .infinity)
+                }
                 .controlSize(.large)
             } else {
                 Picker("Side", selection: $selectedSide) {
@@ -86,29 +102,31 @@ struct HomeView: View {
         .chaosCard()
     }
 
-    private var manualFeedButton: some View {
-        Button {
-            showingManualFeedSheet = true
-        } label: {
-            Label("Add Feed Manually", systemImage: "plus.circle.fill")
-                .frame(maxWidth: .infinity)
-        }
-        .buttonStyle(.bordered)
-        .tint(AppTheme.accent)
-        .controlSize(.large)
-    }
-
-    private var healthButtons: some View {
+    private var actionButtons: some View {
         VStack(spacing: 12) {
+            Button {
+                showingManualFeedSheet = true
+            } label: {
+                Label("Add Feed Manually", systemImage: "plus.circle.fill")
+                    .frame(maxWidth: .infinity)
+            }
+            .tint(AppTheme.accent)
+
+            Button {
+                showingNappySheet = true
+            } label: {
+                Label("Log Nappy", systemImage: "figure.child")
+                    .frame(maxWidth: .infinity)
+            }
+            .tint(AppTheme.nappy)
+
             Button {
                 showingMedicationSheet = true
             } label: {
                 Label("Log Medication", systemImage: "pills.fill")
                     .frame(maxWidth: .infinity)
             }
-            .buttonStyle(.bordered)
             .tint(AppTheme.medication)
-            .controlSize(.large)
 
             Button {
                 showingBloodPressureSheet = true
@@ -116,9 +134,7 @@ struct HomeView: View {
                 Label("Record Blood Pressure", systemImage: "heart.text.square.fill")
                     .frame(maxWidth: .infinity)
             }
-            .buttonStyle(.bordered)
             .tint(AppTheme.bloodPressure)
-            .controlSize(.large)
 
             Button {
                 showingWeightSheet = true
@@ -126,21 +142,9 @@ struct HomeView: View {
                 Label("Record Baby Weight", systemImage: "scalemass.fill")
                     .frame(maxWidth: .infinity)
             }
-            .buttonStyle(.bordered)
             .tint(AppTheme.weight)
-            .controlSize(.large)
-        }
-    }
-
-    private var nappyButton: some View {
-        Button {
-            showingNappySheet = true
-        } label: {
-            Label("Log Nappy", systemImage: "figure.child")
-                .frame(maxWidth: .infinity)
         }
         .buttonStyle(.bordered)
-        .tint(AppTheme.nappy)
         .controlSize(.large)
     }
 

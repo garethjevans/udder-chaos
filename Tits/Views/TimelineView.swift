@@ -81,7 +81,9 @@ struct TimelineView: View {
                 VStack(alignment: .leading) {
                     Text("\(feed.side.title) feed")
                         .font(.headline)
-                    Text(feed.isActive ? "In progress" : DurationFormatter.string(from: feed.duration))
+                    Text(feed.isPaused ? "Paused · \(DurationFormatter.string(from: feed.duration))" :
+                            feed.isActive ? "In progress · \(DurationFormatter.string(from: feed.duration))" :
+                            DurationFormatter.string(from: feed.duration))
                     Text(feed.startedAt, format: .dateTime.day().month().hour().minute())
                         .foregroundStyle(.secondary)
                 }

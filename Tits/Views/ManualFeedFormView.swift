@@ -70,6 +70,11 @@ struct ManualFeedFormView: View {
             feed.startedAt = startedAt
             feed.endedAt = endedAt
             feed.notes = notes
+            feed.pausedAt = nil
+            feed.accumulatedPausedDuration = min(
+                feed.accumulatedPausedDuration,
+                endedAt.timeIntervalSince(startedAt)
+            )
         } else {
             modelContext.insert(FeedSession(
                 side: side,
